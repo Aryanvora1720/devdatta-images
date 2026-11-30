@@ -36,6 +36,9 @@ BathAndBody|8908001285469
 BathAndBody|8929991738544
 BathAndBody|B-2262
 BathAndBody|B-2538
+BathAndBody|8901396315100
+BathAndBody|8901396602361
+BathAndBody|8904018301321
 BiscuitsAndCookies|7622201452919
 BiscuitsAndCookies|7622202030871
 BiscuitsAndCookies|7622202308697
@@ -663,6 +666,8 @@ DeoAndShaving|B-5175
 DeoAndShaving|B-625
 DeoAndShaving|B-7006
 DeoAndShaving|B-SCN
+DeoAndShaving|4987176172433
+DeoAndShaving|4987176213631
 Detergent|4987176044365
 Detergent|4987176044570
 Detergent|4987176124616
@@ -1063,6 +1068,7 @@ FreshenersPestAndHome|B-3134
 FreshenersPestAndHome|B-4100
 FreshenersPestAndHome|B-5005
 FreshenersPestAndHome|B-604
+FreshenersPestAndHome|8906044150119
 HairCare|3948526201778
 HairCare|4902430716871
 HairCare|4902430716888
@@ -1360,6 +1366,8 @@ HairCare|9351167026725
 HairCare|B-1915
 HairCare|B-2143
 HairCare|B-3216
+HairCare|8901030705908
+HairCare|8901247575646
 HealthBabyAndHygiene|4987176147349
 HealthBabyAndHygiene|4987176168399
 HealthBabyAndHygiene|4987176184900
@@ -1505,6 +1513,7 @@ HealthBabyAndHygiene|8908013746323
 HealthBabyAndHygiene|B-6001
 HealthBabyAndHygiene|B-6002
 HealthBabyAndHygiene|B-7004
+HealthBabyAndHygiene|89004876
 HealthDrinks|7622202026447
 HealthDrinks|8901030825668
 HealthDrinks|8901030976964
@@ -1515,6 +1524,11 @@ HealthDrinks|8908005459415
 HealthDrinks|8908005459538
 NoodlesPastaAndInstantFood|8901058014846
 NoodlesPastaAndInstantFood|8901058900187
+NoodlesPastaAndInstantFood|8901042955995
+NoodlesPastaAndInstantFood|8901058000269
+NoodlesPastaAndInstantFood|8901058000290
+NoodlesPastaAndInstantFood|8901088177719
+NoodlesPastaAndInstantFood|8901725006006
 OilAndGhee|8410125511992
 OilAndGhee|8410125600467
 OilAndGhee|8901088000772
@@ -2150,6 +2164,7 @@ SaucesSpreadsAndHoney|8909106030152
 SaucesSpreadsAndHoney|8909106030176
 SaucesSpreadsAndHoney|B-22
 SaucesSpreadsAndHoney|B-2523
+SaucesSpreadsAndHoney|8901207043291
 SkinAndBeauty|42204251
 SkinAndBeauty|6970175253645
 SkinAndBeauty|806360320600
@@ -2178,6 +2193,10 @@ SkinAndBeauty|8909106022591
 SkinAndBeauty|8909106048683
 SkinAndBeauty|8909106056220
 SkinAndBeauty|8909106081338
+SkinAndBeauty|8901030916250
+SkinAndBeauty|8904238302955
+Snacks|8901491001854
+Snacks|8904004401721
 SpicesAndMasala|613070712652
 SpicesAndMasala|613070712768
 SpicesAndMasala|694642202245
