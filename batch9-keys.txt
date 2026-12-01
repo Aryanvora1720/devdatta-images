@@ -50,6 +50,7 @@ BathAndBody|B-2538
 BathAndBody|8901396315100
 BathAndBody|8901396602361
 BathAndBody|8904018301321
+BathAndBody2|B-2121
 BathAndBody|8886467071959
 BathAndBody|8901012116654
 BathAndBody|8901023008436
@@ -1325,6 +1326,7 @@ Chocolates|8902433030260
 Chocolates|8906002009060
 Cleaning|8901396126027
 Cleaning|8901396136019
+Cleaning2|B-9565
 Cleaning|723172708214
 Cleaning|8901023025662
 Cleaning|8901030774119
@@ -2498,6 +2500,7 @@ FreshenersPestAndHome|B-4100
 FreshenersPestAndHome|B-5005
 FreshenersPestAndHome|B-604
 FreshenersPestAndHome|8906044150119
+FreshenersPestAndHome2|B-5001
 FreshenersPestAndHome|3150111195000
 FreshenersPestAndHome|4987176128096
 FreshenersPestAndHome|4987176236340
@@ -2878,6 +2881,7 @@ HairCare|B-2143
 HairCare|B-3216
 HairCare|8901030705908
 HairCare|8901247575646
+HairCare2|B-2999
 HairCare|8909106036079
 HairCare|4987176072931
 HairCare|4987176234360
@@ -3194,6 +3198,7 @@ NoodlesPastaAndInstantFood|8901058000269
 NoodlesPastaAndInstantFood|8901058000290
 NoodlesPastaAndInstantFood|8901088177719
 NoodlesPastaAndInstantFood|8901725006006
+NoodlesPastaAndInstantFood2|B-1524
 NoodlesPastaAndInstantFood|89009710
 NoodlesPastaAndInstantFood|8901014000395
 NoodlesPastaAndInstantFood|8901014000531
@@ -3694,6 +3699,7 @@ OralCare|8909106071728
 OralCare|8909106100268
 OralCare|B-2285
 OralCare|B-5314
+OralCare2|B-2502
 OralCare|8909106064980
 OralCare|4902430345286
 OralCare|4902430664721
