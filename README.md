@@ -1,1 +1,0 @@
-# devdatta-images
